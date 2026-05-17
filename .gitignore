@@ -1,0 +1,40 @@
+# 虚拟环境
+.venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyc
+
+# 环境变量（包含 API 密钥，绝对不能提交）
+.env
+
+# 翻译缓存数据库
+translation_cache.db
+
+# 调试输出与中间产物
+output/
+output1/
+output2/
+output3/
+output4/
+outputnew/
+*.jpg
+*.png
+
+# 翻译结果 JSON（运行时生成，不需要提交）
+*_translation.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# 包管理
+uv.lock

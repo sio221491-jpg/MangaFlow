@@ -1,0 +1,66 @@
+{
+  "manga_title": "胆大党",
+  "version": "1.0",
+  "terms": [
+    {
+      "japanese": "綾瀬桃",
+      "chinese": "绫濑桃",
+      "type": "character",
+      "notes": "本作女主角，主角团昵称「桃」，天生拥有极强灵力的女高中生，祖母是资深灵能力者"
+    },
+    {
+      "japanese": "高倉健",
+      "chinese": "高仓健",
+      "type": "character",
+      "notes": "本作男主角，昵称厄卡伦/超自然君，痴迷UFO与超自然传说的内向男高中生，被外星人改造后获得极限高速移动能力"
+    },
+    {
+      "japanese": "マスター",
+      "chinese": "万事屋店主",
+      "type": "character",
+      "notes": "参考别名Master，游走在超自然事件灰色地带的神秘万事屋经营者，掌握大量外星人、灵体相关的涉密情报"
+    },
+    {
+      "japanese": "タカマ",
+      "chinese": "高马",
+      "type": "character",
+      "notes": "参考别名Takama，主角团核心同伴，和多起超自然异常事件有深度牵连的青年战力"
+    },
+    {
+      "japanese": "シノブ",
+      "chinese": "忍",
+      "type": "character",
+      "notes": "参考别名Shinobu，主角团的重要战力，掌握特殊灵体操控能力的核心角色"
+    },
+    {
+      "japanese": "ヒライ",
+      "chinese": "平井",
+      "type": "character",
+      "notes": "参考别名Hirai，主角团的协作配角，负责协助处理各类超自然突发事件的后勤工作"
+    },
+    {
+      "japanese": "高速ばあさん",
+      "chinese": "高速婆婆",
+      "type": "term",
+      "notes": "本作开篇登场的知名都市传说灵体，能突破物理规则实现超高速移动，是主角团最早遭遇的超自然存在之一"
+    },
+    {
+      "japanese": "オカルトウェポン",
+      "chinese": "超自然武装",
+      "type": "term",
+      "notes": "本作核心设定概念，融合外星黑科技与灵体灵力诞生的特殊武装，是异能力发挥高阶作用的核心载体"
+    },
+    {
+      "japanese": "ダンダダン",
+      "chinese": "胆大党/当哒当",
+      "type": "term",
+      "notes": "本作原标题通用译名，也是主角团后续成立的民间超自然事件应对小队的官方代号"
+    },
+    {
+      "japanese": "セクサリアン",
+      "chinese": "色欲星人",
+      "type": "term",
+      "notes": "本作登场的标志性外星种族，拥有强制催生其他智慧生物原始欲望的特殊能力"
+    }
+  ]
+}

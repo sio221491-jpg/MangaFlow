@@ -1,0 +1,114 @@
+{
+  "manga_title": "チェンソーマン",
+  "version": "1.0",
+  "terms": [
+    {
+      "japanese": "デンジ",
+      "chinese": "电次",
+      "type": "character",
+      "notes": "本作第一部核心主角，电锯恶魔波奇塔的契约者，可变身为电锯人"
+    },
+    {
+      "japanese": "ハヤカワ・アキ",
+      "chinese": "早川秋",
+      "type": "character",
+      "notes": "对魔特异4课成员，先后与狐狸恶魔、未来恶魔、枪之恶魔缔结契约"
+    },
+    {
+      "japanese": "マキマ",
+      "chinese": "玛奇玛",
+      "type": "character",
+      "notes": "内阁直属对魔特异课负责人，真身是支配恶魔"
+    },
+    {
+      "japanese": "パワー",
+      "chinese": "帕瓦",
+      "type": "character",
+      "notes": "血之恶魔，对魔特异4课成员，性格蛮横贪玩"
+    },
+    {
+      "japanese": "ポチタ",
+      "chinese": "波奇塔",
+      "type": "character",
+      "notes": "电锯恶魔，电次最初的共生伙伴，拥有抹除世间存在概念的特殊能力"
+    },
+    {
+      "japanese": "ミタカ・アサ",
+      "chinese": "三鹰朝",
+      "type": "character",
+      "notes": "本作第二部女主角，与战争恶魔夜共生的高中生"
+    },
+    {
+      "japanese": "ヨル",
+      "chinese": "夜",
+      "type": "character",
+      "notes": "战争恶魔，寄宿在三鹰朝体内，性格天真蛮横"
+    },
+    {
+      "japanese": "天使の悪魔",
+      "chinese": "天使恶魔",
+      "type": "character",
+      "notes": "对魔特异4课成员，可通过接触夺走他人寿命生成武器"
+    },
+    {
+      "japanese": "アライ・ヒロカズ",
+      "chinese": "荒井博一",
+      "type": "character",
+      "notes": "公安对魔特异课新人恶魔猎人，与东山小红同期入职"
+    },
+    {
+      "japanese": "チェンソーマン",
+      "chinese": "电锯人",
+      "type": "term",
+      "notes": "本作正式标题，电次变身后的标志性形态的通用称呼"
+    },
+    {
+      "japanese": "対魔特異4課",
+      "chinese": "对魔特异4课",
+      "type": "term",
+      "notes": "日本公安下属的特殊恶魔猎人作战部队，成员均为与强力恶魔契约的精英"
+    },
+    {
+      "japanese": "悪魔",
+      "chinese": "恶魔",
+      "type": "term",
+      "notes": "世界观设定中，由人类的各类恐惧情绪诞生的超自然生命体"
+    },
+    {
+      "japanese": "デビルハンター",
+      "chinese": "恶魔猎人",
+      "type": "term",
+      "notes": "世界观设定中，与恶魔缔结契约、以狩猎恶魔获取报酬为职业的从业者统称"
+    },
+    {
+      "japanese": "支配の悪魔",
+      "chinese": "支配恶魔",
+      "type": "term",
+      "notes": "远古级强大恶魔，核心能力是支配所有自身判定为地位低于自己的对象"
+    },
+    {
+      "japanese": "血の悪魔",
+      "chinese": "血之恶魔",
+      "type": "term",
+      "notes": "帕瓦的真身，可自由操控血液生成各类攻击型武装、甚至构筑临时躯体"
+    },
+    {
+      "japanese": "銃の悪魔",
+      "chinese": "枪之恶魔",
+      "type": "term",
+      "notes": "远古级强力恶魔，由全球人类对枪械枪击的恐惧诞生，破坏力极强"
+    },
+    {
+      "japanese": "未来の悪魔",
+      "chinese": "未来恶魔",
+      "type": "term",
+      "notes": "可以看到目标未来数秒动向的恶魔，曾与早川秋缔结契约"
+    },
+    {
+      "japanese": "狐の悪魔",
+      "chinese": "狐狸恶魔",
+      "type": "term",
+      "notes": "可以吞噬指定目标的恶魔，是早川秋最早缔结契约的恶魔"
+    }
+  ]
+}
